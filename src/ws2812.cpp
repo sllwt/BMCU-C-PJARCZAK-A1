@@ -11,6 +11,7 @@ static inline uint8_t led_scale(uint8_t value)
         ((uint16_t)value * (uint16_t)kLedBrightness + 127u) / 255u
     );
 }
+
 // WS2812B timing (datasheet):
 //  - TH+TL = 1.25us ±600ns
 //  - T0H   = 0.4us  ±150ns
